@@ -1,0 +1,7 @@
+name: p-macos-26
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: macos-26
+    steps:
+      - run: sw_vers
